@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Tue, 01 Dec 2026 08:21:35 GMT
+🟢 **Status:** Online — last synced Wed, 02 Dec 2026 09:54:11 GMT
 
-📌 **Latest public activity:** `Created using Colab` in `HimanshuPathak2725/googleColab` (9 days ago)
+📌 **Latest public activity:** `Created using Colab` in `HimanshuPathak2725/googleColab` (10 days ago)
 
-📦 **Public repos:** 108   👥 **Followers:** 28
+📦 **Public repos:** 110   👥 **Followers:** 28
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
