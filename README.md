@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Fri, 04 Dec 2026 20:10:14 GMT
+🟢 **Status:** Online — last synced Sat, 05 Dec 2026 05:31:24 GMT
 
-📌 **Latest public activity:** `Documentation/signals: Document priority ordering of queued signals\.` in `apache/nuttx` (7 hours ago)
+📌 **Latest public activity:** `Documentation/signals: Document priority ordering of queued signals\.` in `apache/nuttx` (16 hours ago)
 
-📦 **Public repos:** 114   👥 **Followers:** 28
+📦 **Public repos:** 115   👥 **Followers:** 28
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
