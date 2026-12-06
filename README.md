@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sun, 06 Dec 2026 14:58:23 GMT
+🟢 **Status:** Online — last synced Sun, 06 Dec 2026 23:47:35 GMT
 
-📌 **Latest public activity:** `testing/ostest: Add real\-time signal prioritization test\.` in `apache/nuttx\-apps` (1 day ago)
+📌 **Latest public activity:** `Merge remote\-tracking branch 'origin/main' into fix/arch\-search\-dedup\-and\-judge\-ranking` in `ML4SCI/DeepLense\-AI\-Scientist` (6 hours ago)
 
 📦 **Public repos:** 119   👥 **Followers:** 30
 
