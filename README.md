@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sat, 05 Dec 2026 23:40:47 GMT
+🟢 **Status:** Online — last synced Sun, 06 Dec 2026 05:09:56 GMT
 
-📌 **Latest public activity:** `testing/ostest: Add real\-time signal prioritization test\.` in `apache/nuttx\-apps` (16 hours ago)
+📌 **Latest public activity:** `testing/ostest: Add real\-time signal prioritization test\.` in `apache/nuttx\-apps` (21 hours ago)
 
 📦 **Public repos:** 119   👥 **Followers:** 28
 
