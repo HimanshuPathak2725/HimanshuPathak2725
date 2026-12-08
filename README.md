@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Mon, 07 Dec 2026 18:02:37 GMT
+🟢 **Status:** Online — last synced Tue, 08 Dec 2026 09:16:38 GMT
 
-📌 **Latest public activity:** `Merge pull request \#16 from HimanshuPathak2725/dependabot/cargo/aho\-corasick\-1\.1\.5` in `HimanshuPathak2725/VaporWall` (2 hours ago)
+📌 **Latest public activity:** `fix\(code\-check\): gate copy shortcuts, track \_\_init\_\_, lenstronomy methods, and kwargs\_data array writes` in `ML4SCI/DeepLense\-AI\-Scientist` (13 hours ago)
 
-📦 **Public repos:** 119   👥 **Followers:** 31
+📦 **Public repos:** 119   👥 **Followers:** 30
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
