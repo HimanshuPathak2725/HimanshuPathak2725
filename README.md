@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Thu, 10 Dec 2026 02:03:48 GMT
+🟢 **Status:** Online — last synced Thu, 10 Dec 2026 21:43:26 GMT
 
-📌 **Latest public activity:** `fix\(code\-check\): allow scalar comprehensions and flat per\-element dict copies` in `ML4SCI/DeepLense\-AI\-Scientist` (20 hours ago)
+📌 **Latest public activity:** `fix\(code\-check\): allow scalar comprehensions and flat per\-element dict copies` in `ML4SCI/DeepLense\-AI\-Scientist` (1 day ago)
 
 📦 **Public repos:** 119   👥 **Followers:** 30
 
