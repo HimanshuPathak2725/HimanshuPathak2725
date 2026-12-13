@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sun, 13 Dec 2026 03:39:47 GMT
+🟢 **Status:** Online — last synced Sun, 13 Dec 2026 20:42:38 GMT
 
-📌 **Latest public activity:** `fix\(code\-check\): allow scalar comprehensions and flat per\-element dict copies` in `ML4SCI/DeepLense\-AI\-Scientist` (3 days ago)
+📌 **Latest public activity:** `chore\(site\): update canonical URLs and README link for meta\.latentbuild\.me \(\#1\)` in `HimanshuPathak2725/opencode\-meta\-harness` (4 hours ago)
 
-📦 **Public repos:** 119   👥 **Followers:** 42
+📦 **Public repos:** 120   👥 **Followers:** 36
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
