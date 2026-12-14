@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sun, 13 Dec 2026 20:42:38 GMT
+🟢 **Status:** Online — last synced Mon, 14 Dec 2026 11:51:52 GMT
 
-📌 **Latest public activity:** `chore\(site\): update canonical URLs and README link for meta\.latentbuild\.me \(\#1\)` in `HimanshuPathak2725/opencode\-meta\-harness` (4 hours ago)
+📌 **Latest public activity:** `fix\(credibility,mode\-b\): reconcile public evidence, 21 verified citations, and Mode B live preflight security \(\#2\)` in `HimanshuPathak2725/opencode\-meta\-harness` (7 hours ago)
 
-📦 **Public repos:** 120   👥 **Followers:** 36
+📦 **Public repos:** 120   👥 **Followers:** 35
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
