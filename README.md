@@ -26,7 +26,7 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Wed, 16 Dec 2026 05:27:17 GMT
+🟢 **Status:** Online — last synced Wed, 16 Dec 2026 16:33:12 GMT
 
 📌 **Latest public activity:** `fix\(credibility,mode\-b\): reconcile public evidence, 21 verified citations, and Mode B live preflight security \(\#2\)` in `HimanshuPathak2725/opencode\-meta\-harness` (2 days ago)
 
