@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Thu, 17 Dec 2026 21:40:17 GMT
+🟢 **Status:** Online — last synced Fri, 18 Dec 2026 03:29:56 GMT
 
-📌 **Latest public activity:** `fix\(code\-check\): track mid\-try and mid\-with exception states \(Option B\)` in `ML4SCI/DeepLense\-AI\-Scientist` (5 hours ago)
+📌 **Latest public activity:** `fix\(code\-check\): track mid\-try and mid\-with exception states \(Option B\)` in `ML4SCI/DeepLense\-AI\-Scientist` (11 hours ago)
 
 📦 **Public repos:** 120   👥 **Followers:** 35
 
