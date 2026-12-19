@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sat, 19 Dec 2026 03:25:02 GMT
+🟢 **Status:** Online — last synced Sat, 19 Dec 2026 11:18:33 GMT
 
-📌 **Latest public activity:** `fix\(code\-check\): preserve per\-field unresolved precision when finally renders after try edit` in `ML4SCI/DeepLense\-AI\-Scientist` (12 hours ago)
+📌 **Latest public activity:** `fix\(code\-check\): preserve per\-field unresolved precision when finally renders after try edit` in `ML4SCI/DeepLense\-AI\-Scientist` (20 hours ago)
 
 📦 **Public repos:** 121   👥 **Followers:** 36
 
