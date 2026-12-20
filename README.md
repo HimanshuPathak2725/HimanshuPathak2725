@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sun, 20 Dec 2026 11:27:16 GMT
+🟢 **Status:** Online — last synced Sun, 20 Dec 2026 16:36:11 GMT
 
-📌 **Latest public activity:** `chore\(brand\): standalone Simmy hero icon, README and clean repo assets` in `HimanshuPathak2725/simmy` (11 minutes ago)
+📌 **Latest public activity:** `fix\(win\_host\): wait for brain handshake on early prompts, monochrome overlays & dedupe user bubbles` in `HimanshuPathak2725/simmy` (1 hour ago)
 
 📦 **Public repos:** 122   👥 **Followers:** 40
 
