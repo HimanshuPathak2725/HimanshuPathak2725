@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sun, 20 Dec 2026 16:36:11 GMT
+🟢 **Status:** Online — last synced Sun, 20 Dec 2026 20:57:55 GMT
 
-📌 **Latest public activity:** `fix\(win\_host\): wait for brain handshake on early prompts, monochrome overlays & dedupe user bubbles` in `HimanshuPathak2725/simmy` (1 hour ago)
+📌 **Latest public activity:** `fix\(launch\): pure\-ASCII install\.ps1 via text/plain raw URL for PS 5\.1\+7 & add 1200x630 X/OG social card` in `HimanshuPathak2725/simmy` (2 hours ago)
 
-📦 **Public repos:** 122   👥 **Followers:** 40
+📦 **Public repos:** 123   👥 **Followers:** 47
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
