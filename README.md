@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Sun, 20 Dec 2026 20:57:55 GMT
+🟢 **Status:** Online — last synced Mon, 21 Dec 2026 03:27:42 GMT
 
-📌 **Latest public activity:** `fix\(launch\): pure\-ASCII install\.ps1 via text/plain raw URL for PS 5\.1\+7 & add 1200x630 X/OG social card` in `HimanshuPathak2725/simmy` (2 hours ago)
+📌 **Latest public activity:** `fix\(launch\): pure\-ASCII install\.ps1 via text/plain raw URL for PS 5\.1\+7 & add 1200x630 X/OG social card` in `HimanshuPathak2725/simmy` (9 hours ago)
 
 📦 **Public repos:** 123   👥 **Followers:** 47
 
