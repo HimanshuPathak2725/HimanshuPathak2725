@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Wed, 23 Dec 2026 12:56:35 GMT
+🟢 **Status:** Online — last synced Wed, 23 Dec 2026 22:28:06 GMT
 
-📌 **Latest public activity:** `fix\(channel\_ops\): support rectangular paired Kraus dimensions in apply\_channel \(\#2063\)` in `vprusso/toqito` (1 day ago)
+📌 **Latest public activity:** `fix\(channel\_ops\): support rectangular paired Kraus dimensions in apply\_channel \(\#2063\)` in `vprusso/toqito` (2 days ago)
 
 📦 **Public repos:** 124   👥 **Followers:** 45
 
