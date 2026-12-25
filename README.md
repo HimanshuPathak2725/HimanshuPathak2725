@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Fri, 25 Dec 2026 12:54:01 GMT
+🟢 **Status:** Online — last synced Fri, 25 Dec 2026 22:21:21 GMT
 
-📌 **Latest public activity:** `fix\(channel\_ops\): support rectangular paired Kraus dimensions in apply\_channel \(\#2063\)` in `vprusso/toqito` (3 days ago)
+📌 **Latest public activity:** `Merge pull request \#4 from HimanshuPathak2725/feat/simmy\-v0\.3\-architecture` in `HimanshuPathak2725/simmy` (5 hours ago)
 
 📦 **Public repos:** 124   👥 **Followers:** 45
 
