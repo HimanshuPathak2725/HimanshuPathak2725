@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Mon, 28 Dec 2026 04:08:44 GMT
+🟢 **Status:** Online — last synced Mon, 28 Dec 2026 15:17:12 GMT
 
-📌 **Latest public activity:** `release\(v0\.3\.1\): GPU D2D1GaussianBlur Acrylic, File Manager focus, scroll detent scaling & browser confirm focus restore` in `HimanshuPathak2725/simmy` (1 day ago)
+📌 **Latest public activity:** `release\(v0\.3\.1\): GPU D2D1GaussianBlur Acrylic, File Manager focus, scroll detent scaling & browser confirm focus restore` in `HimanshuPathak2725/simmy` (2 days ago)
 
 📦 **Public repos:** 124   👥 **Followers:** 45
 
