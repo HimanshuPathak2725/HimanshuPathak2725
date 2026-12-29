@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Tue, 29 Dec 2026 01:23:57 GMT
+🟢 **Status:** Online — last synced Tue, 29 Dec 2026 14:20:32 GMT
 
-📌 **Latest public activity:** `release\(v0\.3\.1\): GPU D2D1GaussianBlur Acrylic, File Manager focus, scroll detent scaling & browser confirm focus restore` in `HimanshuPathak2725/simmy` (2 days ago)
+📌 **Latest public activity:** `chore\(scoop\): update bucket/simmy\.json SHA\-256 for v0\.3\.2 release` in `HimanshuPathak2725/simmy` (9 hours ago)
 
-📦 **Public repos:** 124   👥 **Followers:** 45
+📦 **Public repos:** 125   👥 **Followers:** 38
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
