@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Tue, 29 Dec 2026 14:20:32 GMT
+🟢 **Status:** Online — last synced Tue, 29 Dec 2026 22:57:58 GMT
 
-📌 **Latest public activity:** `chore\(scoop\): update bucket/simmy\.json SHA\-256 for v0\.3\.2 release` in `HimanshuPathak2725/simmy` (9 hours ago)
+📌 **Latest public activity:** `fix\(install,site,readme\): harden install\.ps1 with auto zip fallback, add CMD/bypass commands and SmartScreen guidance` in `HimanshuPathak2725/simmy` (4 hours ago)
 
-📦 **Public repos:** 125   👥 **Followers:** 38
+📦 **Public repos:** 125   👥 **Followers:** 37
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
