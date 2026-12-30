@@ -26,9 +26,9 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Tue, 29 Dec 2026 22:57:58 GMT
+🟢 **Status:** Online — last synced Wed, 30 Dec 2026 04:27:30 GMT
 
-📌 **Latest public activity:** `fix\(install,site,readme\): harden install\.ps1 with auto zip fallback, add CMD/bypass commands and SmartScreen guidance` in `HimanshuPathak2725/simmy` (4 hours ago)
+📌 **Latest public activity:** `fix\(install,site,readme\): harden install\.ps1 with auto zip fallback, add CMD/bypass commands and SmartScreen guidance` in `HimanshuPathak2725/simmy` (9 hours ago)
 
 📦 **Public repos:** 125   👥 **Followers:** 37
 
