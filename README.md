@@ -26,11 +26,11 @@ I build systems and run controlled experiments to understand how agents learn fr
 
 <!-- LIVE-STATS:START -->
 
-🟢 **Status:** Online — last synced Fri, 01 Jan 2027 14:17:48 GMT
+🟢 **Status:** Online — last synced Fri, 01 Jan 2027 23:04:48 GMT
 
-📌 **Latest public activity:** `docs\(readme\): redesign README with product\-first layout and non\-technical onboarding` in `HimanshuPathak2725/simmy` (53 minutes ago)
+📌 **Latest public activity:** `docs\(readme\): redesign README with product\-first layout and non\-technical onboarding` in `HimanshuPathak2725/simmy` (9 hours ago)
 
-📦 **Public repos:** 125   👥 **Followers:** 39
+📦 **Public repos:** 134   👥 **Followers:** 39
 
 _This section refreshes automatically via GitHub Actions every 6 hours._
 
